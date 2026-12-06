@@ -5,27 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found — MOVANA</title>
 <meta name="description" content="This page could not be found.">
-<base href="/movana-site/">
 <meta name="theme-color" content="#19372E">
+<base href="/movana-site/">
 <meta name="robots" content="noindex">
-
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.className+=' js';</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="announcement"><span class="dot" aria-hidden="true"></span>Now introducing MOVANA to residential communities <span class="sep">·</span> Gurugram</div>
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="MOVANA home"><span class="brand-mark" aria-hidden="true">M</span><span class="brand-name">MOVANA</span></a>
+    <a class="brand" href="index.html" aria-label="MOVANA home"><img class="brand-mark" src="images/logo-96.png" srcset="images/logo-96.png 1x, images/logo-192.png 2x" width="44" height="44" alt=""><span class="brand-name">MOVANA</span></a>
     <div class="nav-panel" id="nav-panel">
-      <nav aria-label="Main"><div class="nav-links"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="programmes.html">Programmes</a><a class="nav-link" href="societies.html">For Societies</a><a class="nav-link" href="about.html">About</a></div></nav>
-      <div class="nav-cta"><a class="btn btn-primary" href="join.html">Join the Movement</a></div>
+      <nav aria-label="Main"><div class="nav-links"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="programmes.html">Programmes</a><a class="nav-link" href="societies.html">For Societies</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="health-screening.html">Health screening</a></div></nav>
+      <div class="nav-cta"><a class="btn btn-primary" href="join.html">Join MOVANA <span aria-hidden="true">↗</span></a></div>
     </div>
-    <a class="btn btn-primary btn-sm header-cta" href="join.html">Join the Movement</a>
+    <a class="btn btn-primary btn-sm header-cta" href="join.html">Join MOVANA <span aria-hidden="true">↗</span></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu"><span class="bars" aria-hidden="true"></span></button>
   </div>
 </header>
@@ -40,40 +42,49 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <a class="brand" href="index.html" aria-label="MOVANA home"><span class="brand-mark" aria-hidden="true">M</span><span class="brand-name">MOVANA</span></a>
-        <p class="footer-tag">Move Together. Live Better.<br>Professionally guided community fitness, right where you live.</p>
+        <a class="brand" href="index.html" aria-label="MOVANA home"><img class="brand-mark" src="images/logo-96.png" srcset="images/logo-96.png 1x, images/logo-192.png 2x" width="44" height="44" alt=""><span class="brand-name">MOVANA</span></a>
+        <p class="footer-tag">Thoughtful movement for healthier, more connected communities.</p>
       </div>
       <div>
         <h4>Explore</h4>
         <ul>
-          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#philosophy">Our philosophy</a></li>
           <li><a href="programmes.html">Programmes</a></li>
           <li><a href="about.html">About MOVANA</a></li>
-          <li><a href="join.html">Join &amp; Contact</a></li>
+          <li><a href="join.html">Join MOVANA</a></li>
         </ul>
       </div>
       <div>
         <h4>For societies</h4>
         <ul>
           <li><a href="societies.html">Pilot information</a></li>
-          <li><a href="societies.html#request">Request a Presentation</a></li>
-          <li><a href="societies.html#pilot">Corona Optus pilot</a></li>
+          <li><a href="societies.html#request">Request a presentation</a></li>
+          <li><a href="societies.html#pilot">Our first community</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Members</h4>
+        <ul>
+          <li><a href="health-screening.html">Health screening</a></li>
+          <li><a href="assets/movana-member-health-screening.pdf" target="_blank" rel="noopener">Printable form (PDF)</a></li>
+          <li><a href="assets/movana-member-health-screening-editable.docx" download>Editable form (DOCX)</a></li>
         </ul>
       </div>
       <div class="foot-contact">
         <h4>Get in touch</h4>
-        <div><a href="join.html#join-form" data-contact="whatsapp" aria-disabled="true" data-text="Hello MOVANA, I would like to know more.">WhatsApp<em class="soon-tag soon">Coming soon</em></a></div>
+        <div><a href="join.html#join-form" data-contact="whatsapp" aria-disabled="true">WhatsApp<em class="soon-tag soon">Coming soon</em></a></div>
         <div><a href="join.html#join-form" data-contact="email" aria-disabled="true">Email<em class="soon-tag soon">Coming soon</em></a></div>
         <div><a href="join.html#join-form">Leave your details</a></div>
-        <div><span class="soon-line">Corona Optus, Sector 37C, Gurugram</span></div>
+        <div><span class="soon-line"><span data-cfg="societyName">Corona Optus</span>, <span data-cfg="societyLocation">Sector 37C, Gurugram</span></span></div>
       </div>
     </div>
     <div class="footer-legal">
-      <p>Launch-stage proposal. Program details subject to finalisation and written society approval. Not medical advice.</p>
-      <p>&copy; 2026 MOVANA. All rights reserved.</p>
+      <p>Launch-stage concept. Program details, pricing, schedules and availability are subject to finalisation and written society approval. Website content is general information, not medical advice.</p>
+      <p>&copy; <span id="year">2026</span> MOVANA. All rights reserved. &nbsp;·&nbsp; Move Together. Live Better.</p>
     </div>
   </div>
 </footer>
+<a class="whatsapp-float" id="whatsappFloat" href="join.html#join-form" hidden aria-label="Contact MOVANA on WhatsApp" title="Contact MOVANA on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1.2-1.2-1.8-.9-.7.6c-.8-.3-1.6-1.1-1.9-1.9l.6-.7-.9-1.8z" fill="currentColor" stroke="none"/></svg></a>
 <script src="config.js"></script>
 <script src="site.js" defer></script>
 </body>
